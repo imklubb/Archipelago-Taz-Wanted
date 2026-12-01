@@ -1,5 +1,12 @@
-## Please note, this was created with the assistance of AI. For more details, click the message below
+## 👉 Download Latest Release by clicking the "Releases" Side Bar! 👉
+
+
+### Please note, this was created with the assistance of AI. For more details, click the message below
 - https://discord.com/channels/731205301247803413/1509296168931164190/1537273863300452424
+
+## Source Code
+- **Original source:** [imklubb-Archipelago-Games / worlds/tazwanted](https://github.com/imklubb/imklubb-Archipelago-Games/tree/main/worlds/tazwanted), where this apworld is developed.
+- Each release's source is also copied into this repo's [Source Code](Source%20Code) folder.
 
 # Taz Wanted — Setup Guide
 
