@@ -1,0 +1,10 @@
+{
+  "restex.ps2": {
+    "tazbiglogo.bmp": {
+      "blob": "textures/restex.ps2/tazbiglogo.bmp.bin",
+      "crc": "0x18E66A77",
+      "len": 131312,
+      "sha256": "dbd2da9ee2acd83f99087a499a7e07db2153cb3bc246a3e9276016e7f2f2aa56"
+    }
+  }
+}

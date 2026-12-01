@@ -1,0 +1,21 @@
+# What must NOT go into a built .apworld.
+#
+# Archipelago's "Build APWorlds" component honours THIS file. It does not
+# read .gitignore -- so anything kept out of the repo by that one is still
+# fair game for the zip unless it is named here too. `data/GLOBAL.apignore`
+# already covers __pycache__, .git, .gitignore, .apignore and the root
+# archipelago.json (which AP regenerates), and nothing else.
+#
+# The one that matters is the client state file. It records a player's own
+# run -- their seed, their received items, where they are -- and it is
+# written next to the world when the client runs from source. Shipping one
+# inside a release would put a real person's save in everybody's download.
+taz_client_state_*.json
+
+# Compiled and built artefacts that have no business in a world zip.
+*.pyc
+*.apworld
+
+# Dev leftovers, in case one is ever written here rather than at the root.
+*.orig
+*.rej

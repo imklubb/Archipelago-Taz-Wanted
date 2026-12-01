@@ -1,0 +1,103 @@
+{
+  "disc": "Taz - Wanted (USA) (En,Fr,De,Es,It)",
+  "files": {
+    "BLITZ.PSS": {
+      "sha256": "e362fcfd450fdf3716c20dab7843bce9c285e63a0cd8270d7442eefe91d15a55",
+      "size": 7684100
+    },
+    "ICON.ICN": {
+      "sha256": "b587a2b53f73d75e64773d043c39033b78a9779af34514807ea310a33f832f72",
+      "size": 94592
+    },
+    "INFOID.PSS": {
+      "sha256": "ecaea2f70fed4d76ba42e47f5a3e36e9af28ada510adb3ecd144f12716f45562",
+      "size": 6389764
+    },
+    "MODULES/BKERNEL.IRX": {
+      "sha256": "fddbf2d0382d4129a56bec79e312afec2b00c909a6ca505e588d7ee1a01076ed",
+      "size": 31107
+    },
+    "MODULES/BMUSIC.IRX": {
+      "sha256": "55d9628cadd223a6282d9611505e61ce2c69b1225f849fd1e887a65a247b612b",
+      "size": 58544
+    },
+    "MODULES/BSOUND.IRX": {
+      "sha256": "e9fd19dc3627750f61194e4a5862266c7fe12705af2500f13c05e29b40bee0da",
+      "size": 5076
+    },
+    "MODULES/BSTREAM.IRX": {
+      "sha256": "b7d620894f99f7467a62ef130f68dd5464cea87b9bbb87821395023e0b211b62",
+      "size": 36360
+    },
+    "MODULES/IOPRP243.IMG": {
+      "sha256": "0e6f411bdbe7fb15084d7f2accde85fd9d1780b240a48a04e38292939445fcc3",
+      "size": 253201
+    },
+    "MODULES/LIBSD.IRX": {
+      "sha256": "dd593d288fe2f801a991a5822382e3f756f5078b72a5008e85fbd6d37fd73300",
+      "size": 25397
+    },
+    "MODULES/MCMAN.IRX": {
+      "sha256": "804ee51670407c3d71fe56155e76b4a40a1d8f9d3077e12890efcdf6826e542e",
+      "size": 90805
+    },
+    "MODULES/MCSERV.IRX": {
+      "sha256": "1195d3cb96f46a13f0342dc14c7bc4f55240aad2bf85427f7f38a0bea57331e8",
+      "size": 7353
+    },
+    "MODULES/PADMAN.IRX": {
+      "sha256": "8879a8ffb9d67a34c902c80e7d566eb964c02e23b1ee1f70900af065c217f5b2",
+      "size": 44917
+    },
+    "MODULES/SDRDRV.IRX": {
+      "sha256": "e82385cf40f89dd905a58230da05c410146bf27f2421322f353e83eb920b13b2",
+      "size": 6977
+    },
+    "MODULES/SIO2MAN.IRX": {
+      "sha256": "d02dd7bcf83a802c388b6ce1fdd447b4d5c29dcc7ba11000ccd66f8f14714fd6",
+      "size": 6553
+    },
+    "SLUS_202.36": {
+      "sha256": "efc911f07d967fd5046989e1bb825b184e13638feb3f4605d4085bfa0a7491a5",
+      "size": 4002736
+    },
+    "SPLSHSCR.PS2": {
+      "sha256": "8283ea9851ce105e6d06bd05704f5c57a21ffaae56526f10801e1e6e87839279",
+      "size": 38429328
+    },
+    "STREAMS.PS2": {
+      "sha256": "36c60221761330e794c384c8605fa0215d2d45e6b0b3f3360285a16e74188573",
+      "size": 232785920
+    },
+    "SYSTEM.CNF": {
+      "sha256": "8988b111ae335e59c3c386a748c829bcc570a9434b7164161606b28f4a6e0c47",
+      "size": 57
+    },
+    "TAZ.PS2": {
+      "sha256": "d673b2b573a0f9fe0a36fa2b5f85e9a10fc6787fe0145746dea00a23f389ff8f",
+      "size": 352354304
+    },
+    "TEXT.PS2": {
+      "sha256": "80b03f6a8547f7e05e03cd8230c04f3f24ad7c81dec7c57acecd3683418162e1",
+      "size": 898912
+    },
+    "WARNER.PSS": {
+      "sha256": "b006348ea57b95a0a3bdadc6d447039e75f0bdeb0554df42ed975d2d2989f1a1",
+      "size": 6848516
+    }
+  },
+  "raw_bytes": 746983440,
+  "raw_sha256": "d1393e19f3edbc707e47b6069e78bfa6bd19b4998957a80e1ed04fcd99ebb00e",
+  "sectors": 317595,
+  "variants": [
+    {
+      "files": {
+        "MODULES/BKERNEL.IRX": "b2380cec86bd49ddc8a9b937cfe8d1c5eb12789217fcd226e3861f45e795020b",
+        "MODULES/BSTREAM.IRX": "fcaa3937349c912fd5e7d466e04db616ad80e58ce5173ebfe1323209836be2f5",
+        "MODULES/IOPRP243.IMG": "72843dd8ad83903ede617431b21d2b71d8287aba8b1753a6edbf4275eb4312ae",
+        "SLUS_202.36": "aa4e6ef6e7a16112ea612fd69a90e919d82436cd58a783d14d9bf965dee1aa2b"
+      },
+      "name": "CD-to-DVD conversion"
+    }
+  ]
+}
